@@ -1,75 +1,67 @@
-<!-- KARAKUX IA LOGO -->
-<img src="assets/logo.png.png" alt="KARAKUX IA Logo">
-
-<!-- ANA ARAYÜZ -->
-<img src="assets/app-preview.png.png" alt="KARAKUX IA Ana Arayüz">
-
-<!-- SESLİ SOHBET -->
-<img src="assets/voice-chat-preview.png" alt="Sesli Sohbet">
-
-<!-- SOHBETLER -->
-<img src="assets/conversations-preview.png" alt="Sohbetler Bölümü">
-
-<!-- GÖRSEL OLUŞTURMA -->
-<img src="assets/image-preview.png" alt="Görsel Oluşturma">
-
-<!-- AYARLAR -->
-<img src="assets/settings-preview.png" alt="Ayarlar"> 
-
 
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KARAKUX IA | Yapay Zekâ Asistanı</title>
+<title>KARAKUX IA | Yapay Zekâ</title>
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
-    background: #080808;
-    color: #ffffff;
+    background: #050505;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
 }
 
 header {
     width: 100%;
-    padding: 22px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    padding: 15px 7%;
+    background: #090909;
     border-bottom: 1px solid #292929;
-    background: #050505;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     position: sticky;
     top: 0;
     z-index: 100;
 }
 
-.logo {
+.logo-area {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-size: 23px;
-    font-weight: bold;
-    letter-spacing: 2px;
 }
 
-.logo img {
-    width: 42px;
-    height: 42px;
+.logo-area img {
+    width: 48px;
+    height: 48px;
     object-fit: contain;
 }
 
+.logo-area h2 {
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
 nav a {
-    color: #cccccc;
+    color: #ddd;
     text-decoration: none;
-    margin-left: 25px;
     font-size: 14px;
     transition: 0.3s;
 }
@@ -82,93 +74,72 @@ nav a:hover {
     min-height: 620px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 80px 20px;
-    background:
-        radial-gradient(ellipse at center, #242424 0%, #080808 65%);
+    padding: 60px 20px;
+    background: radial-gradient(circle, #202020 0%, #050505 65%);
 }
 
 .hero img {
     width: 150px;
     height: 150px;
     object-fit: contain;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
+}
+
+.version {
+    border: 1px solid #777;
+    padding: 6px 18px;
+    border-radius: 30px;
+    color: #ddd;
+    font-size: 13px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 7vw, 70px);
-    letter-spacing: 5px;
+    font-size: clamp(35px, 7vw, 65px);
+    letter-spacing: 4px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    color: #aaaaaa;
-    font-size: 17px;
     max-width: 650px;
-    line-height: 1.8;
+    color: #aaa;
+    font-size: 17px;
+    margin-bottom: 30px;
 }
 
-.version {
-    margin: 25px 0;
-    padding: 10px 22px;
-    border: 1px solid #777777;
-    border-radius: 30px;
-    color: white;
-    font-size: 13px;
-    letter-spacing: 2px;
-}
-
-.buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-top: 15px;
-}
-
-.btn {
-    padding: 14px 28px;
+.button {
+    display: inline-block;
     background: white;
     color: black;
     text-decoration: none;
-    border-radius: 5px;
+    padding: 13px 27px;
+    border-radius: 7px;
     font-weight: bold;
     transition: 0.3s;
 }
 
-.btn:hover {
-    background: #bdbdbd;
+.button:hover {
+    background: #ccc;
     transform: translateY(-3px);
 }
 
-.btn-outline {
-    background: transparent;
-    color: white;
-    border: 1px solid #777777;
-}
-
-.btn-outline:hover {
-    background: white;
-    color: black;
-}
-
 section {
-    padding: 85px 8%;
+    padding: 75px 8%;
 }
 
 .section-title {
     text-align: center;
-    font-size: 34px;
+    font-size: 32px;
     margin-bottom: 15px;
 }
 
 .section-description {
     text-align: center;
-    color: #999999;
-    margin-bottom: 45px;
-    line-height: 1.7;
+    color: #999;
+    margin-bottom: 40px;
 }
 
 .features {
@@ -178,121 +149,111 @@ section {
 }
 
 .feature {
-    background: #111111;
+    background: #101010;
     border: 1px solid #292929;
-    padding: 28px;
-    border-radius: 10px;
+    padding: 25px;
+    border-radius: 12px;
     transition: 0.3s;
 }
 
 .feature:hover {
-    border-color: #ffffff;
+    border-color: #888;
     transform: translateY(-5px);
 }
 
 .feature h3 {
+    margin-bottom: 10px;
     font-size: 19px;
-    margin-bottom: 13px;
 }
 
 .feature p {
-    color: #999999;
-    line-height: 1.7;
+    color: #aaa;
     font-size: 14px;
 }
 
 .screenshots {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 25px;
 }
 
 .screen {
-    background: #111111;
+    background: #111;
     padding: 12px;
     border: 1px solid #292929;
     border-radius: 10px;
+    overflow: hidden;
 }
 
 .screen img {
     width: 100%;
     display: block;
     border-radius: 6px;
-    border: 1px solid #333333;
+    border: 1px solid #333;
+    object-fit: contain;
 }
 
 .screen h3 {
-    padding: 15px 5px 5px;
+    padding: 13px 5px 5px;
+    font-size: 16px;
 }
 
-.about {
-    background: #101010;
-    border-top: 1px solid #292929;
-    border-bottom: 1px solid #292929;
-}
-
-.about-content {
+.about-list {
     max-width: 900px;
     margin: auto;
-    background: #080808;
-    border: 1px solid #292929;
-    padding: 35px;
-    border-radius: 10px;
+    display: grid;
+    gap: 10px;
 }
 
-.about-content p {
-    color: #c2c2c2;
-    line-height: 1.9;
-    margin-bottom: 12px;
+.about-item {
+    background: #101010;
+    border: 1px solid #252525;
+    padding: 13px 17px;
+    border-radius: 7px;
+    color: #ccc;
 }
 
 .download {
     text-align: center;
-    background: radial-gradient(ellipse at center, #222222, #080808 70%);
-}
-
-.download h2 {
-    font-size: 35px;
-    margin-bottom: 20px;
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 20px;
 }
 
 .download p {
-    color: #aaaaaa;
-    line-height: 1.8;
-    margin-bottom: 25px;
+    color: #aaa;
+    margin: 15px 0 25px;
 }
 
 footer {
+    border-top: 1px solid #292929;
     text-align: center;
     padding: 30px 15px;
-    color: #777777;
-    border-top: 1px solid #292929;
+    color: #777;
     font-size: 13px;
 }
 
 @media (max-width: 700px) {
     header {
         flex-direction: column;
-        gap: 18px;
+        gap: 15px;
     }
 
     nav {
-        display: flex;
         flex-wrap: wrap;
         justify-content: center;
         gap: 15px;
     }
 
-    nav a {
-        margin: 0;
-    }
-
     section {
-        padding: 60px 6%;
+        padding: 55px 5%;
     }
 
-    .about-content {
-        padding: 22px;
+    .hero {
+        min-height: 530px;
     }
 }
 </style>
@@ -301,9 +262,9 @@ footer {
 <body>
 
 <header>
-    <div class="logo">
-        <img src="assets/logo.png.png" alt="KARAKUX IA">
-        KARAKUX IA
+    <div class="logo-area">
+        <img src="assets/logo.png.png" alt="KARAKUX IA Logo">
+        <h2>KARAKUX IA</h2>
     </div>
 
     <nav>
@@ -317,76 +278,68 @@ footer {
 
 <main>
 
-<div class="hero" id="anasayfa">
+<section class="hero" id="anasayfa">
     <img src="assets/logo.png.png" alt="KARAKUX IA Logo">
+
+    <div class="version">SÜRÜM 1.0 — DEMO</div>
 
     <h1>KARAKUX IA</h1>
 
     <p>
-        Yeni nesil yapay zekâ asistanı.
-        Sorularını sor, fikirlerini geliştir ve
-        dijital dünyada yeni bir deneyim keşfet.
+        Yeni nesil yapay zekâ deneyimine hoş geldin.
+        KARAKUX IA; sohbet, sesli iletişim, görsel özellikler
+        ve kullanıcı dostu arayüzü bir araya getiren
+        kişisel yapay zekâ asistanıdır.
     </p>
 
-    <div class="version">SÜRÜM 1.0 — DEMO</div>
-
-    <div class="buttons">
-        <a href="#ozellikler" class="btn">Özellikleri Keşfet</a>
-        <a href="#indir" class="btn btn-outline">İndirme Alanı</a>
-    </div>
-</div>
+    <a href="#ozellikler" class="button">Keşfet</a>
+</section>
 
 <section id="ozellikler">
     <h2 class="section-title">Özellikler</h2>
     <p class="section-description">
-        KARAKUX IA ile sunulan temel özellikler.
+        KARAKUX IA ile kullanabileceğin temel özellikler.
     </p>
 
     <div class="features">
 
         <div class="feature">
             <h3>Yapay Zekâ Sohbeti</h3>
-            <p>Yapay zekâ ile metin üzerinden iletişim kurabilir,
-            sorular sorabilir ve çeşitli konularda yanıtlar alabilirsin.</p>
+            <p>Sorular sorabilir, bilgi alabilir ve yapay zekâ ile sohbet edebilirsin.</p>
         </div>
 
         <div class="feature">
             <h3>Sesli Sohbet</h3>
-            <p>Sesli iletişim özellikleriyle farklı bir sohbet
-            deneyimi yaşayabilirsin.</p>
+            <p>Sesli iletişim özelliğiyle uygulama üzerinden konuşabilirsin.</p>
         </div>
 
         <div class="feature">
             <h3>Sesli Yanıt</h3>
-            <p>Asistanın verdiği metin yanıtlarını sesli olarak
-            dinleyebilirsin.</p>
+            <p>Yapay zekânın verdiği yanıtları sesli olarak dinleyebilirsin.</p>
         </div>
 
         <div class="feature">
             <h3>Sohbet Geçmişi</h3>
-            <p>Önceki konuşmalarına ulaşabilir ve sohbetlerini
-            düzenli şekilde takip edebilirsin.</p>
+            <p>Önceki konuşmalarını görüntüleyebilir ve geçmiş sohbetlerine ulaşabilirsin.</p>
         </div>
 
         <div class="feature">
             <h3>Görsel Özellikleri</h3>
-            <p>Desteklenen görsel özelliklerini kullanarak
-            yaratıcı çalışmalar gerçekleştirebilirsin.</p>
+            <p>Desteklenen görsel özellikleriyle resimler üzerinde işlem yapabilirsin.</p>
         </div>
 
         <div class="feature">
             <h3>Kullanıcı Ayarları</h3>
-            <p>Uygulamanın sunduğu ayarları kullanarak
-            deneyimini yönetebilirsin.</p>
+            <p>Uygulama ayarlarını kendi kullanımına göre düzenleyebilirsin.</p>
         </div>
 
     </div>
 </section>
 
 <section id="ekranlar">
-    <h2 class="section-title">Uygulama Arayüzü</h2>
+    <h2 class="section-title">Uygulama Ekranları</h2>
     <p class="section-description">
-        KARAKUX IA'nın gerçek uygulama ekranlarından görüntüler.
+        KARAKUX IA masaüstü uygulamasından görüntüler.
     </p>
 
     <div class="screenshots">
@@ -402,7 +355,7 @@ footer {
         </div>
 
         <div class="screen">
-            <img src="assets/conversations-preview.png" alt="Sohbetler">
+            <img src="assets/conversations-preview.png" alt="Sohbet Geçmişi">
             <h3>Sohbet Geçmişi</h3>
         </div>
 
@@ -419,91 +372,88 @@ footer {
     </div>
 </section>
 
-<section class="about" id="hakkinda">
+<section id="hakkinda">
     <h2 class="section-title">KARAKUX IA Hakkında</h2>
     <p class="section-description">
-        Projenin amacı, özellikleri ve geliştirme süreci.
+        Projenin amacı ve sunduğu deneyim.
     </p>
 
-    <div class="about-content">
+    <div class="about-list">
 
-        <p>01 — KARAKUX IA, kişisel bir yapay zekâ asistanı projesidir.</p>
-        <p>02 — Projenin amacı kullanıcıya farklı bir dijital deneyim sunmaktır.</p>
-        <p>03 — KARAKUX IA, masaüstü kullanımına odaklanmaktadır.</p>
-        <p>04 — Uygulamanın ilk yayınlanan sürümü 1.0 DEMO'dur.</p>
-        <p>05 — DEMO sürümü projenin başlangıç aşamasını temsil eder.</p>
-        <p>06 — Proje sürekli geliştirilmek üzere tasarlanmıştır.</p>
-        <p>07 — Arayüzde siyah ve beyaz renkler tercih edilmiştir.</p>
-        <p>08 — Tasarımda sade ve modern bir görünüm hedeflenmiştir.</p>
-        <p>09 — Kullanıcıların uygulamayı kolayca kullanabilmesi amaçlanmıştır.</p>
-        <p>10 — Ana bölüm üzerinden yapay zekâ sohbeti başlatılabilir.</p>
-        <p>11 — Metin tabanlı sohbet temel özelliklerden biridir.</p>
-        <p>12 — Kullanıcılar farklı konularda sorular yöneltebilir.</p>
-        <p>13 — Yapay zekâ destekli yanıtlar sunulabilir.</p>
-        <p>14 — Sohbet deneyimi uygulamanın merkezinde yer alır.</p>
-        <p>15 — Sesli özellikler de uygulamanın parçalarındandır.</p>
-        <p>16 — Sesli sohbet desteği farklı bir iletişim yöntemi sunar.</p>
-        <p>17 — Metin yanıtlarını sesli dinleme özelliği bulunmaktadır.</p>
-        <p>18 — Bu özellik erişilebilirliği artırmayı amaçlar.</p>
-        <p>19 — Sohbet geçmişi bölümü konuşmaları takip etmeye yardımcı olur.</p>
-        <p>20 — Kullanıcılar önceki konuşmalarını görüntüleyebilir.</p>
-        <p>21 — Görsel özellikleri yaratıcı kullanım imkânı sunar.</p>
-        <p>22 — Uygulamada ayarlar bölümü de bulunmaktadır.</p>
-        <p>23 — Ayarlar, kullanıcı deneyimini yönetmeye yardımcı olur.</p>
-        <p>24 — KARAKUX IA'nın arayüzü dikkat dağıtmayan bir yapıdadır.</p>
-        <p>25 — Gereksiz görsel kalabalıktan uzak durulmuştur.</p>
-        <p>26 — Siyah arka plan tasarımın ana unsurudur.</p>
-        <p>27 — Beyaz yazılar okunabilirliği destekler.</p>
-        <p>28 — Logo, projenin görsel kimliğini temsil eder.</p>
-        <p>29 — Web sitesi de aynı tasarım anlayışını taşır.</p>
-        <p>30 — Site üzerinden uygulamanın özellikleri incelenebilir.</p>
-        <p>31 — Gerçek uygulama ekran görüntüleri ziyaretçilere sunulur.</p>
-        <p>32 — Böylece kullanıcılar uygulamayı önceden tanıyabilir.</p>
-        <p>33 — KARAKUX IA bağımsız bir proje olarak geliştirilmektedir.</p>
-        <p>34 — Projenin geliştirilmesinde yeni fikirler önemlidir.</p>
-        <p>35 — Kullanıcı deneyimini iyileştirmek hedeflenmektedir.</p>
-        <p>36 — Gelecek sürümlerde yeni özellikler eklenebilir.</p>
-        <p>37 — Hataların giderilmesi geliştirme sürecinin parçasıdır.</p>
-        <p>38 — DEMO sürümü nihai sürüm olarak değerlendirilmemelidir.</p>
-        <p>39 — Bazı özellikler geliştirme aşamasında olabilir.</p>
-        <p>40 — Uygulamanın performansı zamanla iyileştirilebilir.</p>
-        <p>41 — Arayüz üzerinde yeni düzenlemeler yapılabilir.</p>
-        <p>42 — Kullanım kolaylığı geliştirme hedeflerinden biridir.</p>
-        <p>43 — KARAKUX IA, teknolojiye yönelik bir geliştirme projesidir.</p>
-        <p>44 — Proje yeni deneyimler kazanılarak büyütülmektedir.</p>
-        <p>45 — Her yeni sürümde daha iyi bir deneyim hedeflenir.</p>
-        <p>46 — Bu web sitesi projenin resmi tanıtım alanıdır.</p>
-        <p>47 — Ziyaretçiler buradan güncel proje bilgilerini inceleyebilir.</p>
-        <p>48 — Sürüm bilgisi açık şekilde belirtilmektedir.</p>
-        <p>49 — İlk sürümün adı KARAKUX IA 1.0 DEMO'dur.</p>
-        <p>50 — KARAKUX IA'nın geliştirme yolculuğu devam etmektedir.</p>
+        <div class="about-item">01. KARAKUX IA kişisel yapay zekâ asistanı projesidir.</div>
+        <div class="about-item">02. Projenin adı KARAKUX IA olarak belirlenmiştir.</div>
+        <div class="about-item">03. İlk demo sürümü 1.0 olarak hazırlanmıştır.</div>
+        <div class="about-item">04. Uygulama masaüstü kullanımını hedeflemektedir.</div>
+        <div class="about-item">05. Tasarımda siyah ve beyaz renkler kullanılmıştır.</div>
+        <div class="about-item">06. Kullanıcı dostu bir arayüz amaçlanmıştır.</div>
+        <div class="about-item">07. Yapay zekâ sohbet özelliği bulunmaktadır.</div>
+        <div class="about-item">08. Kullanıcılar sorularını yazılı olarak sorabilir.</div>
+        <div class="about-item">09. Uygulama bilgi edinme amacıyla kullanılabilir.</div>
+        <div class="about-item">10. Sesli sohbet özelliği desteklenmektedir.</div>
+        <div class="about-item">11. Sesli iletişim deneyimi sunulmaktadır.</div>
+        <div class="about-item">12. Yapay zekâ yanıtları sesli okunabilir.</div>
+        <div class="about-item">13. Sohbet geçmişi özelliği bulunmaktadır.</div>
+        <div class="about-item">14. Önceki konuşmalar görüntülenebilir.</div>
+        <div class="about-item">15. Görsel özellikleri uygulamaya eklenmiştir.</div>
+        <div class="about-item">16. Kullanıcılar desteklenen görsellerle çalışabilir.</div>
+        <div class="about-item">17. Ayarlar bölümü kullanıcı kontrolü sağlar.</div>
+        <div class="about-item">18. Uygulama sürekli geliştirilmeye açıktır.</div>
+        <div class="about-item">19. Projenin temel hedefi kolay kullanımdır.</div>
+        <div class="about-item">20. Arayüz sade bir tasarıma sahiptir.</div>
+        <div class="about-item">21. KARAKUX IA bağımsız bir proje olarak geliştirilmiştir.</div>
+        <div class="about-item">22. Projede kullanıcı deneyimine önem verilir.</div>
+        <div class="about-item">23. Menülerin anlaşılır olması hedeflenmiştir.</div>
+        <div class="about-item">24. Uygulama farklı kullanım senaryolarına hitap eder.</div>
+        <div class="about-item">25. Yazılı sohbet temel özelliklerden biridir.</div>
+        <div class="about-item">26. Sesli yanıtlar kullanım kolaylığı sağlar.</div>
+        <div class="about-item">27. Sohbet kayıtları geçmiş bölümünde görüntülenebilir.</div>
+        <div class="about-item">28. Görsel bölümünde görsel işlemleri desteklenir.</div>
+        <div class="about-item">29. Ayarlar bölümü uygulama deneyimini düzenler.</div>
+        <div class="about-item">30. Web sitesi projenin tanıtımı için hazırlanmıştır.</div>
+        <div class="about-item">31. Web sitesi mobil cihazlarla uyumludur.</div>
+        <div class="about-item">32. Bilgisayarlarda da rahat kullanım hedeflenmiştir.</div>
+        <div class="about-item">33. Tasarımda gereksiz karmaşadan kaçınılmıştır.</div>
+        <div class="about-item">34. Siyah arka plan marka kimliğinin parçasıdır.</div>
+        <div class="about-item">35. Beyaz yazılar okunabilirliği destekler.</div>
+        <div class="about-item">36. Uygulama ekran görüntüleri tanıtım amacıyla sunulur.</div>
+        <div class="about-item">37. Proje yeni özelliklerle güncellenebilir.</div>
+        <div class="about-item">38. Demo sürümü ilk deneyimi sunmak için hazırlanmıştır.</div>
+        <div class="about-item">39. Sürüm 1.0 geliştirme sürecinin başlangıcıdır.</div>
+        <div class="about-item">40. Kullanıcı geri bildirimleri geliştirmeye yardımcı olabilir.</div>
+        <div class="about-item">41. Projede işlevsellik ön planda tutulmaktadır.</div>
+        <div class="about-item">42. Basit kullanım akışı hedeflenmiştir.</div>
+        <div class="about-item">43. KARAKUX IA kendine ait bir marka kimliğine sahiptir.</div>
+        <div class="about-item">44. Logo ve arayüz tasarımı bu kimliği yansıtır.</div>
+        <div class="about-item">45. Web sitesi uygulamanın özelliklerini tanıtır.</div>
+        <div class="about-item">46. İndirme alanı masaüstü sürümü için ayrılmıştır.</div>
+        <div class="about-item">47. Yeni sürümlerde özellikler değişebilir.</div>
+        <div class="about-item">48. Projenin geliştirilmesi devam edebilir.</div>
+        <div class="about-item">49. KARAKUX IA teknoloji ve yapay zekâyı bir araya getirir.</div>
+        <div class="about-item">50. KARAKUX IA 1.0 DEMO'ya hoş geldiniz!</div>
 
     </div>
 </section>
 
-<section class="download" id="indir">
-    <h2>KARAKUX IA 1.0 DEMO</h2>
+<section id="indir">
+    <div class="download">
+        <h2 class="section-title">KARAKUX IA 1.0 DEMO</h2>
 
-    <p>
-        KARAKUX IA masaüstü uygulamasını keşfet.
-        <br>
-        Windows sürümü için indirme alanı.
-    </p>
+        <p>
+            KARAKUX IA masaüstü uygulamasını keşfet.
+            Windows sürümünün indirme bağlantısı burada yer alacaktır.
+        </p>
 
-    <!-- EXE DOSYANIN BAĞLANTISINI BURAYA EKLE -->
-    <a href="#" class="btn">Çok Yakında İndir</a>
-
-    <p style="margin-top:20px;font-size:13px;">
-        Sürüm: 1.0 DEMO
-    </p>
+        <a href="#" class="button">Çok Yakında İndir</a>
+    </div>
 </section>
 
 </main>
 
 <footer>
     <p>© 2026 KARAKUX IA — Tüm hakları saklıdır.</p>
-    <p style="margin-top:8px;">Bağımsız bir yapay zekâ asistanı projesi.</p>
+    <p>Version 1.0 DEMO</p>
 </footer>
 
 </body>
 </html>
+
