@@ -2,105 +2,392 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KARAKUX IA | Yapay Zekâ</title>
-    <style>
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #0b1020;
-            color: white;
-        }
-        header {
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #26314b;
-        }
-        .logo { font-size: 25px; font-weight: bold; color: #69a8ff; }
-        .hero {
-            min-height: 75vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 50px 20px;
-        }
-        h1 { font-size: clamp(38px, 7vw, 68px); margin-bottom: 12px; }
-        h1 span { color: #69a8ff; }
-        p { color: #b8c4dc; line-height: 1.7; max-width: 650px; }
-        .button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 15px 28px;
-            background: #2878ed;
-            color: white;
-            text-decoration: none;
-            border-radius: 9px;
-            font-weight: bold;
-        }
-        .features {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-            padding: 30px 8% 70px;
-        }
-        .feature {
-            background: #151e33;
-            border: 1px solid #293957;
-            border-radius: 14px;
-            padding: 25px;
-            width: 260px;
-            text-align: center;
-        }
-        footer {
-            text-align: center;
-            padding: 25px;
-            border-top: 1px solid #26314b;
-            color: #8795ae;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f9fd">
+<meta name="description" content="KARAKUX IA - Yapay zekâ sohbeti, görsel oluşturma ve sesli yanıt özelliklerini bir araya getiren bağımsız proje.">
+<title>KARAKUX IA | Yapay Zekâ</title>
+<style>
+:root {
+    --blue: #246bfd;
+    --blue-dark: #1454d9;
+    --navy: #101b35;
+    --muted: #68758d;
+    --bg: #f7f9fd;
+    --white: #ffffff;
+    --border: #e6ebf3;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+}
+a { text-decoration: none; color: inherit; }
+header {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: rgba(255,255,255,.94);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo {
+    font-size: 23px;
+    font-weight: 850;
+    letter-spacing: -1px;
+}
+.logo span { color: var(--blue); }
+nav { display: flex; gap: 30px; align-items: center; }
+nav a {
+    font-size: 14px;
+    color: #59667e;
+    font-weight: 600;
+}
+nav a:hover { color: var(--blue); }
+.nav-button {
+    background: var(--blue);
+    color: white;
+    padding: 11px 19px;
+    border-radius: 9px;
+}
+.hero {
+    padding: 105px 8% 95px;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1500px;
+    margin: auto;
+}
+.tag {
+    display: inline-block;
+    color: var(--blue);
+    background: #eaf1ff;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: .3px;
+}
+h1 {
+    font-size: clamp(43px, 5.5vw, 68px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    margin: 23px 0 18px;
+}
+h1 span { color: var(--blue); }
+.hero p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+.actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.button {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 9px;
+    background: var(--blue);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .2s;
+}
+.button:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+.button-outline {
+    background: white;
+    color: var(--navy);
+    border: 1px solid var(--border);
+}
+.button-outline:hover {
+    background: #edf3ff;
+    color: var(--blue);
+}
+.preview {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 17px;
+    box-shadow: 0 25px 70px rgba(25,55,105,.10);
+}
+.preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 4px 17px;
+    border-bottom: 1px solid var(--border);
+}
+.preview-brand { font-weight: 800; }
+.preview-brand span { color: var(--blue); }
+.preview-status {
+    font-size: 11px;
+    color: #168b55;
+    background: #e8f8ef;
+    padding: 6px 9px;
+    border-radius: 20px;
+}
+.chat-area {
+    padding: 23px 8px 10px;
+    min-height: 255px;
+}
+.chat-label {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+.message {
+    padding: 13px 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 90%;
+    margin-bottom: 13px;
+}
+.message.user {
+    background: #edf3ff;
+    margin-left: auto;
+}
+.message.ai {
+    background: #f3f5f9;
+}
+.preview-input {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 13px;
+    color: #98a3b6;
+    font-size: 12px;
+    margin-top: 8px;
+}
+.section {
+    padding: 85px 8%;
+}
+.section-white { background: white; }
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    letter-spacing: -1.5px;
+    margin: 0 0 13px;
+}
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin: 0;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+.feature {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 28px;
+    transition: .2s;
+}
+.feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(25,55,105,.07);
+}
+.icon {
+    width: 47px;
+    height: 47px;
+    display: grid;
+    place-items: center;
+    color: var(--blue);
+    background: #edf3ff;
+    border-radius: 12px;
+    font-size: 22px;
+}
+.feature h3 { font-size: 19px; margin: 21px 0 10px; }
+.feature p {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 14px;
+    margin: 0;
+}
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+.about p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
+}
+.version {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 15px;
+    border: 1px solid #dce7ff;
+    background: #edf3ff;
+    color: var(--blue);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 750;
+}
+footer {
+    background: #101b35;
+    color: #c5cee0;
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+footer strong { color: white; font-size: 17px; }
+footer span { color: #8d9ab2; }
+@media (max-width: 800px) {
+    header { padding: 0 5%; }
+    nav { gap: 13px; }
+    nav a { font-size: 12px; }
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 75px 6%;
+        gap: 40px;
+    }
+    .features { grid-template-columns: 1fr; }
+    .section { padding: 65px 6%; }
+}
+@media (max-width: 480px) {
+    header { height: auto; min-height: 70px; flex-wrap: wrap; padding: 15px 5%; gap: 12px; }
+    nav { width: 100%; justify-content: space-between; }
+    nav a { font-size: 11px; }
+    .nav-button { padding: 8px 10px; }
+    h1 { letter-spacing: -1.8px; }
+    footer { flex-direction: column; text-align: center; }
+}
+</style>
 </head>
 <body>
-    <header>
-        <div class="logo">KARAKUX IA</div>
-        <div>Bağımsız Yapay Zekâ Projesi</div>
-    </header>
 
-    <main>
-        <section class="hero">
-            <h1>Gelecek <span>KARAKUX</span> ile başlıyor.</h1>
-            <p>
-                KARAKUX IA; yapay zekâ sohbeti, görsel oluşturma
-                ve sesli yanıt özelliklerini bir araya getiren
-                bağımsız bir yapay zekâ projesidir.
-            </p>
-            <a class="button" href="#ozellikler">Projeyi Keşfet</a>
-        </section>
+<header>
+    <a href="#" class="logo">KARAKUX <span>IA</span></a>
+    <nav>
+        <a href="#">Ana Sayfa</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#hakkinda">Hakkında</a>
+        <a href="#surum" class="nav-button">Sürüm 1.0</a>
+    </nav>
+</header>
 
-        <section class="features" id="ozellikler">
-            <div class="feature">
-                <h2>💬 Yapay Zekâ Sohbeti</h2>
-                <p>Sorular sor, fikirlerini paylaş ve yanıtlar al.</p>
-            </div>
-            <div class="feature">
-                <h2>🎨 Görsel Oluşturma</h2>
-                <p>Yapay zekâ ile yaratıcı görseller oluştur.</p>
-            </div>
-            <div class="feature">
-                <h2>🔊 Sesli Yanıt</h2>
-                <p>Yanıtları sesli olarak dinle.</p>
-            </div>
-        </section>
-    </main>
+<main>
+<section class="hero">
+    <div>
+        <span class="tag">BAĞIMSIZ YAPAY ZEKÂ PROJESİ</span>
+        <h1>Teknolojiyle tanış.<br><span>KARAKUX IA.</span></h1>
+        <p>
+            Yapay zekâ sohbeti, görsel oluşturma ve sesli yanıt
+            özelliklerini tek bir masaüstü uygulamasında buluşturan
+            bağımsız bir proje.
+        </p>
+        <div class="actions">
+            <a href="#ozellikler" class="button">Projeyi Keşfet →</a>
+            <a href="#hakkinda" class="button button-outline">Hakkında</a>
+        </div>
+    </div>
 
-    <footer>
-        KARAKUX IA 1.0 · Geliştirilmeye devam ediyor.
-    </footer>
+    <div class="preview">
+        <div class="preview-top">
+            <div class="preview-brand">KARAKUX <span>IA</span></div>
+            <div class="preview-status">● Arayüz önizlemesi</div>
+        </div>
+        <div class="chat-area">
+            <div class="chat-label">YAPAY ZEKÂ SOHBETİ</div>
+            <div class="message user">
+                Merhaba KARAKUX IA!
+            </div>
+            <div class="message ai">
+                Merhaba! KARAKUX IA'ya hoş geldin.
+                Sana nasıl yardımcı olabilirim?
+            </div>
+            <div class="message user">
+                Bana bir proje fikri öner.
+            </div>
+            <div class="message ai">
+                Bir fikri birlikte geliştirebilir, planlayabilir
+                ve yeni şeyler keşfedebiliriz.
+            </div>
+            <div class="preview-input">Mesajını buraya yaz...</div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-white" id="ozellikler">
+    <div class="section-heading">
+        <h2>Tek uygulamada üç özellik.</h2>
+        <p>KARAKUX IA'nın sunduğu temel özellikleri keşfet.</p>
+    </div>
+
+    <div class="features">
+        <article class="feature">
+            <div class="icon">✦</div>
+            <h3>Yapay Zekâ Sohbeti</h3>
+            <p>Sorular sor, fikirlerini paylaş ve yapay zekâdan
+            metin tabanlı yanıtlar al.</p>
+        </article>
+
+        <article class="feature">
+            <div class="icon">▧</div>
+            <h3>Görsel Oluşturma</h3>
+            <p>Yaratıcı fikirlerini yapay zekâ destekli
+            görsellere dönüştür.</p>
+        </article>
+
+        <article class="feature">
+            <div class="icon">♫</div>
+            <h3>Sesli Yanıt</h3>
+            <p>Uygulamanın verdiği yanıtları sesli olarak
+            dinleyebil.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="hakkinda">
+    <div class="about">
+        <div class="section-heading">
+            <h2>Bir fikirden projeye.</h2>
+            <p>KARAKUX IA hakkında</p>
+        </div>
+        <p>
+            KARAKUX IA, kullanıcıların yapay zekâ teknolojileriyle
+            kolayca etkileşim kurabilmesi amacıyla geliştirilen
+            bağımsız bir yazılım projesidir. Proje sürekli
+            geliştirilmeye ve yeni özelliklerle büyümeye devam ediyor.
+        </p>
+        <div class="version" id="surum">MEVCUT SÜRÜM · 1.0</div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <strong>KARAKUX <span style="color:#5790ff">IA</span></strong>
+    <span>© 2026 KARAKUX IA · Bağımsız yapay zekâ projesi.</span>
+</footer>
+
 </body>
 </html>
