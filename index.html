@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KARAKUX IA | Yapay Zekâ</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+        }
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #26314b;
+        }
+        .logo { font-size: 25px; font-weight: bold; color: #69a8ff; }
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        h1 { font-size: clamp(38px, 7vw, 68px); margin-bottom: 12px; }
+        h1 span { color: #69a8ff; }
+        p { color: #b8c4dc; line-height: 1.7; max-width: 650px; }
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 28px;
+            background: #2878ed;
+            color: white;
+            text-decoration: none;
+            border-radius: 9px;
+            font-weight: bold;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px 8% 70px;
+        }
+        .feature {
+            background: #151e33;
+            border: 1px solid #293957;
+            border-radius: 14px;
+            padding: 25px;
+            width: 260px;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #26314b;
+            color: #8795ae;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">KARAKUX IA</div>
+        <div>Bağımsız Yapay Zekâ Projesi</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Gelecek <span>KARAKUX</span> ile başlıyor.</h1>
+            <p>
+                KARAKUX IA; yapay zekâ sohbeti, görsel oluşturma
+                ve sesli yanıt özelliklerini bir araya getiren
+                bağımsız bir yapay zekâ projesidir.
+            </p>
+            <a class="button" href="#ozellikler">Projeyi Keşfet</a>
+        </section>
+
+        <section class="features" id="ozellikler">
+            <div class="feature">
+                <h2>💬 Yapay Zekâ Sohbeti</h2>
+                <p>Sorular sor, fikirlerini paylaş ve yanıtlar al.</p>
+            </div>
+            <div class="feature">
+                <h2>🎨 Görsel Oluşturma</h2>
+                <p>Yapay zekâ ile yaratıcı görseller oluştur.</p>
+            </div>
+            <div class="feature">
+                <h2>🔊 Sesli Yanıt</h2>
+                <p>Yanıtları sesli olarak dinle.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        KARAKUX IA 1.0 · Geliştirilmeye devam ediyor.
+    </footer>
+</body>
+</html>
